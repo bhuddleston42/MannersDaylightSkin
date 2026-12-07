@@ -1,0 +1,6 @@
+## Interface: 16001
+## Title: Manners Daylight Skin
+## Notes: Automatically styles the Manners buff prompt and its queue with your DaylightUI theme. Disable this companion to use the original Manners look.
+## Dependencies: Manners, DaylightUI
+## Version: 1.0.2
+Skin.lua
