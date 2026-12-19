@@ -12,6 +12,10 @@ Use Manners to configure buffs, queue behavior and thanks. The skin only changes
 
 The integration uses the Manners prompt renderer tested with Manners 1.15.18. If the renderer is unavailable the skin reports the compatibility issue and leaves the prompt alone.
 
+## UI support
+
+The Manners buff prompt automatically matches your **Daylight** fonts, accent color and panels. You need both **Manners** and **Daylight**. Your buff and queue settings stay in Manners.
+
 ## Support
 
 Please include the addon version, UI and steps to reproduce when reporting an issue on GitHub.
