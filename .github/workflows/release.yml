@@ -19,6 +19,8 @@ jobs:
         run: sudo apt-get update && sudo apt-get install -y lua5.1
       - name: Validate public addon and stable release version
         run: node tools/validate.js
+      - name: Verify release notes
+        run: node tools/release-notes.cjs
       - name: Run regression checks
         run: |
           if [ -f tests/ci.sh ]; then bash tests/ci.sh; fi
